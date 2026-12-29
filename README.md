@@ -60,6 +60,7 @@ Starting from a blank n8n canvas is slow. Starting from a proven workflow is fas
 | 19 | Chat with Postgresql Database | AI Agent, OpenAI, Postgres, Memory | 11 | Ask questions about your Postgres database in plain English — AI agent translates to SQL and answers. |
 | 20 | Generate SQL queries from schema only - AI-powered | OpenAI, Memory, MySQL, AI Agent | 29 | Point AI at your MySQL schema and generate correct SQL queries from plain-English requests. |
 | 21 | Anomaly Detection Monitor | HTTP API | 17 | Detects anomalies in datasets on a schedule — flags outliers from HTTP data sources. |
+| 26 | [Compare two n8n mission passes](neomundi-mission-passes.json) | n8n, NeoMundi community node | 7 | Compare two synthetic mission passes locally and inspect their different token counts. |
 
 ### 🧑‍💼 HR & Recruiting
 
